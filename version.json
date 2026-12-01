@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "mandatory": true,
   "pageUrl": "https://seka74.github.io/fox-mobile/",
-  "downloadUrl": "https://github.com/Seka74/fox-mobile/releases/latest/download/FOX_Mobile_Setup_v1.1.0.exe",
-  "notes": "تحديث v1.1.0: بيع الموبايلات بالـ IMEI والإكسسوارات معاً في شاشة الكاشير + جرد كامل بالكميات والأصناف والقيمة + صلاحية تعديل وحذف شاملة للمدير مع سجل رقابة غير قابل للحذف."
+  "downloadUrl": "https://github.com/Seka74/fox-mobile/releases/latest/download/FOX_Mobile_Setup_v1.2.0.exe",
+  "notes": "تحديث v1.2.0: بيع الموبايلات بالـ IMEI والإكسسوارات معاً في شاشة الكاشير + جرد كامل بالكميات والأصناف والقيمة + صلاحية تعديل وحذف شاملة للمدير مع سجل رقابة غير قابل للحذف."
 }
